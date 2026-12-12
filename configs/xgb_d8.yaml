@@ -1,0 +1,24 @@
+features: v3
+seed: 42
+valid_day: 4
+rounds:
+  validate: 1200
+  full: 380
+early_stopping: 100
+max_bin: 256
+params:
+  objective: rank:ndcg
+  max_depth: 8
+  eta: 0.03
+  min_child_weight: 100
+  subsample: 0.8
+  colsample_bytree: 0.6
+  lambda: 1.0
+  alpha: 0.1
+  max_bin: 256
+  device: cuda
+  ndcg_exp_gain: 0
+outputs:
+  oof: artifacts/predictions/oof_xgb_d8.pkl
+  model: artifacts/models/final_xgb_d8.ubj
+  predictions: artifacts/predictions/test_pred_xgb_d8.npy

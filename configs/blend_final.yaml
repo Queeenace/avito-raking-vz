@@ -1,0 +1,7 @@
+inputs:
+  - artifacts/submissions/submission.csv
+  - artifacts/predictions/test_pred_xgb_d9.csv
+  - artifacts/predictions/test_pred_xgb_d8.csv
+weights: [0.55, 0.4, 0.05]
+output: artifacts/submissions/submission_blend3.csv
+rank: true
